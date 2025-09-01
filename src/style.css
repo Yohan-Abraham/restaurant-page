@@ -39,15 +39,3 @@ nav button {
     font-size: 1.2rem;
     font-weight: bold;
 }
-
-#content {
-    height: 52em;
-    width: 100%;
-    background-image: url(Hero.avif);
-    background-repeat: no-repeat;
-    background-position: center;
-    background-size: cover;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-}
