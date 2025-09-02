@@ -5,11 +5,10 @@
     padding: 0;
     margin: 0;
     box-sizing: border-box;
-
 }
 
 body {
-    background-color: black;
+    background-color: rgb(24, 24, 28);
     color: white;
     height: 100vh;
     font-family: "Raleway", sans-serif;
@@ -17,8 +16,8 @@ body {
 
 header {
     font-family: "Playfair Display SC", serif;
-    background-color: rgb(26, 26, 26);
-    padding: 2em 8em;
+    background-color: rgb(24, 24, 28);
+    padding: 1% 8em;
     display: flex;
     align-self: center;
     justify-content: space-between;
@@ -33,7 +32,7 @@ nav {
 nav button {
     margin: 0 2em;
     color: white;
-    background-color: rgb(32, 32, 32);
+    background-color: rgb(24, 24, 28);
     box-shadow: none;
     border: none;
     font-size: 1.2rem;
