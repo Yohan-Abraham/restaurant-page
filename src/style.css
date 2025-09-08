@@ -38,3 +38,7 @@ nav button {
     font-size: 1.2rem;
     font-weight: bold;
 }
+
+nav button:hover {
+    font-size: 1.3rem;
+}

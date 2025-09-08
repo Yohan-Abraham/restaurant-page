@@ -132,36 +132,69 @@ function homePage() {
     const footer = document.createElement("footer");
     content.appendChild(footer);
 
-    const footerHeader = document.createElement("h3");
-    footerHeader.textContent = "Ember & Olive";
-    footer.appendChild(footerHeader);
+    const footerName = document.createElement("h3");
+    footerName.textContent = `Ember & Olive`;
+    footer.appendChild(footerName);
 
-    const visit = document.createElement("h4");
-    visit.textContent = "Visit Us: 1234 Willow Street, UK";
-    footer.appendChild(visit);
+    const storeInfo = document.createElement("div");
+    storeInfo.classList.add("store-info");
+    footer.appendChild(storeInfo);
 
-    const hrsContainer = document.createElement("div");
-    footer.appendChild(hrsContainer);
+    const storeHeader = document.createElement("h4");
+    storeHeader.textContent = `Our Store`;
+    storeInfo.appendChild(storeHeader);
 
-    const hrs = document.createElement("h4");
-    hrs.textContent = "Hours";
-    hrsContainer.appendChild(hrs);
+    const footerHome = document.createElement("p");
+    footerHome.textContent = `Home`;
+    storeInfo.appendChild(footerHome);
 
-    const tueThu = document.createElement("h4");
-    tueThu.textContent = "Tue – Thu: 11:30 AM – 9:30 PM";
-    hrsContainer.appendChild(tueThu);
+    const footerMenu = document.createElement("p");
+    footerMenu.textContent = `Menu`;
+    storeInfo.appendChild(footerMenu);
 
-    const friSat = document.createElement("h4");
-    friSat.textContent = "Fri – Sat: 11:30 AM – 11:00 PM";
-    hrsContainer.appendChild(friSat);
+    const aboutUs = document.createElement("p");
+    aboutUs.textContent = `About`;
+    storeInfo.appendChild(aboutUs);
 
-    const sun = document.createElement("h4");
-    sun.textContent = "Sun: 11:30 AM – 8:30 PM";
-    hrsContainer.appendChild(sun);
+    const hours = document.createElement("div");
+    hours.classList.add("hours");
+    footer.appendChild(hours);
 
-    const mon = document.createElement("h4");
-    mon.textContent = "Mon: Closed";
-    hrsContainer.appendChild(mon);
+    const hoursHeader = document.createElement("h4");
+    hoursHeader.textContent = `Hours`;
+    hours.appendChild(hoursHeader);
+
+    const hrs1 = document.createElement("p");
+    hrs1.textContent = `Tue - Thu: 11:30 AM - 9:30 PM`;
+    hours.appendChild(hrs1);
+
+    const hrs2 = document.createElement("p");
+    hrs2.textContent = `Fri - Sat: 11:30 AM - 11:00 PM`;
+    hours.appendChild(hrs2);
+
+    const hrs3 = document.createElement("p");
+    hrs3.textContent = `Sun - Mon: 11:30 AM - 8:30 PM`;
+    hours.appendChild(hrs3);
+
+    const contactContainer = document.createElement("div");
+    contactContainer.classList.add("contact");
+    footer.appendChild(contactContainer);
+
+    const contactHeader = document.createElement("h4");
+    contactHeader.textContent = `Contact Us`;
+    contactContainer.appendChild(contactHeader);
+
+    const address = document.createElement("p");
+    address.textContent = `47 Oakwood Lane, London, UK`;
+    contactContainer.appendChild(address);
+
+    const phoneNumber = document.createElement("p");
+    phoneNumber.textContent = `+1 111 111 1111`;
+    contactContainer.appendChild(phoneNumber);
+
+    const email = document.createElement("p");
+    email.textContent = `hello@emberandolive.com`;
+    contactContainer.appendChild(email);
 }
 
 
