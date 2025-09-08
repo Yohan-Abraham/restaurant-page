@@ -1,0 +1,172 @@
+@import url('https://fonts.googleapis.com/css2?family=Libertinus+Math&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Playfair+Display+SC:ital,wght@0,400;0,700;0,900;1,400;1,700;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Libertinus+Math&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Playfair+Display+SC:ital,wght@0,400;0,700;0,900;1,400;1,700;1,900&family=Raleway:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+.menu-display {
+    height: 80em;
+    width: 100vw;
+    padding: 5em 12em;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr 1fr;
+    justify-items: center;
+    align-items: center;
+}
+
+.mezze {
+    grid-column: 1;
+    grid-row: 1;
+}
+
+.ribeye {
+    grid-column: 1;
+    grid-row: 2;
+}
+
+.slovaki {
+    grid-column: 2;
+    grid-row: 2;
+}
+
+.baklava {
+    grid-column: 1;
+    grid-row: 3;
+}
+
+.mangocake {
+    grid-column: 2;
+    grid-row: 3;
+}
+
+.cheesecake {
+    grid-column: 3;
+    grid-row: 3;
+}
+
+.cheesecake,
+.mangocake,
+.baklava,
+.mezze,
+.ribeye,
+.slovaki {
+    height: 20em;
+    width: 20em;
+    background-color: black;
+    border-radius: 20px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 2fr 1fr 2fr;
+}
+
+
+.cheesecake-img,
+.mangocake-img,
+.baklava-img,
+.mezze-img,
+.ribeye-img,
+.slovaki-img {
+    grid-column: 1/4;
+    grid-row: 1;
+    height: 10em;
+    width: 100%;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+}
+
+.mezze-img {
+    background: url(../images/mezze-bowl.avif);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.ribeye-img {
+    background: url(../images/ribeye-steak.avif);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.slovaki-img {
+    background: url(../images/chicken-solvaki.avif);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.cheesecake-img {
+    background: url(../images/cheesecake.avif);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.mangocake-img {
+    background-image: url(../images/mango\ cake.avif);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+
+.baklava-img {
+    background-image: url(../images/baklava-sundae.avif);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+
+.cheesecake-price,
+.mangocake-price,
+.baklava-price,
+.mezze-price,
+.ribeye-price,
+.slovaki-price {
+    grid-column: 3;
+    grid-row: 2;
+    justify-self: end;
+    padding: 1em;
+    font-weight: bold;
+}
+
+.cheesecake-header,
+.mangocake-header,
+.baklava-header,
+.mezze-header,
+.ribeye-header,
+.slovaki-header {
+    grid-row: 2/3;
+    grid-column: 1/3;
+    font-size: medium;
+    font-weight: bold;
+    padding: 1em 0.5em;
+}
+
+.cheesecake-text,
+.mangocake-text,
+.baklava-text,
+.mezze-text,
+.ribeye-text,
+.slovaki-text {
+    grid-row: 3;
+    grid-column: 1/4;
+    padding: 0.5em;
+}
+
+footer {
+    background-color: rgb(28, 28, 28);
+    margin-top: 5em;
+    display: flex;
+    align-items: center;
+}
+
+footer h3 {
+    font-family: "Playfair Display SC", serif;
+    margin: 10em;
+}
+
+footer h4 {
+    margin-bottom: 0.5em;
+}
+
+footer div {
+    margin-right: 8em;
+}
