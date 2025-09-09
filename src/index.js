@@ -2,6 +2,7 @@ import "./style.css";
 import "./menu/menu.css";
 import { homePage } from "./home/home.js";
 import { aboutPage } from "./about/about.js";
+import { menuPage } from "./menu/menu.js";
 
 // const home = document.querySelector("#home");
 // const menu = document.querySelector("#menu");
@@ -28,6 +29,7 @@ import { aboutPage } from "./about/about.js";
 //     about.style.borderBottom = "none";
 //     menu.style.borderBottom = "3px solid orange";
 //     resetPage();
+//     menuPage();
 // });
 
 // about.addEventListener("click", () => {
@@ -39,3 +41,5 @@ import { aboutPage } from "./about/about.js";
 // });
 
 // homePage();
+
+menuPage();
