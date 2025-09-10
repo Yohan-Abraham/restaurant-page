@@ -128,6 +128,77 @@ function menuPage() {
     dish5Text.textContent = `Dry-aged ribeye, seasoned with sea salt and thyme, served with roasted potatoes and grilled asparagus.`;
     dish5Container.appendChild(dish5Text);
 
+    //dish 6
+    const dish6Container = document.createElement("div");
+    dish6Container.classList.add("slovaki");
+    menuContainer.appendChild(dish6Container);
+
+    const dish6Image = document.createElement("div");
+    dish6Image.classList.add("slovaki-img");
+    dish6Container.appendChild(dish6Image);
+
+    const dish6Header = document.createElement("div");
+    dish6Header.classList.add("slovaki-header");
+    dish6Header.textContent = "Charred Chicken Souvlaki";
+    dish6Container.appendChild(dish6Header);
+
+    const dish6Price = document.createElement("div");
+    dish6Price.classList.add("slovaki-price");
+    dish6Price.textContent = "$22";
+    dish6Container.appendChild(dish6Price);
+
+    const dish6Text = document.createElement("div");
+    dish6Text.classList.add("slovaki-text");
+    dish6Text.textContent = `Skewered chicken marinated in lemon, oregano, and garlic, served with warm pita and tzatziki.`;
+    dish6Container.appendChild(dish6Text);
+
+    //dish 7
+    const dish7Container = document.createElement("div");
+    dish7Container.classList.add("baklava");
+    menuContainer.appendChild(dish7Container);
+
+    const dish7Image = document.createElement("div");
+    dish7Image.classList.add("baklava-img");
+    dish7Container.appendChild(dish7Image);
+
+    const dish7Header = document.createElement("div");
+    dish7Header.classList.add("baklava-header");
+    dish7Header.textContent = "Baklava";
+    dish7Container.appendChild(dish7Header);
+
+    const dish7Price = document.createElement("div");
+    dish7Price.classList.add("baklava-price");
+    dish7Price.textContent = "$8";
+    dish7Container.appendChild(dish7Price);
+
+    const dish7Text = document.createElement("div");
+    dish7Text.classList.add("baklava-text");
+    dish7Text.textContent = `Crunchy layers of filo, honey, and pistachios.`;
+    dish7Container.appendChild(dish7Text);
+
+    //dish 8
+    const dish8Container = document.createElement("div");
+    dish8Container.classList.add("mangocake");
+    menuContainer.appendChild(dish8Container);
+
+    const dish8Image = document.createElement("div");
+    dish8Image.classList.add("mangocake-img");
+    dish8Container.appendChild(dish8Image);
+
+    const dish8Header = document.createElement("div");
+    dish8Header.classList.add("mangocake-header");
+    dish8Header.textContent = "Mango Delight Cake";
+    dish8Container.appendChild(dish8Header);
+
+    const dish8Price = document.createElement("div");
+    dish8Price.classList.add("mangocake-price");
+    dish8Price.textContent = "$8";
+    dish8Container.appendChild(dish8Price);
+
+    const dish8Text = document.createElement("div");
+    dish8Text.classList.add("mangocake-text");
+    dish8Text.textContent = `A moist sponge layered with whipped cream and fresh mango purée, finished with seasonal mango slices.`;
+    dish8Container.appendChild(dish8Text);
 
     //footer
     const footer = document.createElement("footer");
