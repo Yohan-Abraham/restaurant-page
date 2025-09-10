@@ -200,6 +200,30 @@ function menuPage() {
     dish8Text.textContent = `A moist sponge layered with whipped cream and fresh mango purée, finished with seasonal mango slices.`;
     dish8Container.appendChild(dish8Text);
 
+    //dish 9
+    const dish9Container = document.createElement("div");
+    dish9Container.classList.add("cheesecake");
+    menuContainer.appendChild(dish9Container);
+
+    const dish9Image = document.createElement("div");
+    dish9Image.classList.add("cheesecake-img");
+    dish9Container.appendChild(dish9Image);
+
+    const dish9Header = document.createElement("div");
+    dish9Header.classList.add("cheesecake-header");
+    dish9Header.textContent = "New York Cheesecake";
+    dish9Container.appendChild(dish9Header);
+
+    const dish9Price = document.createElement("div");
+    dish9Price.classList.add("cheesecake-price");
+    dish9Price.textContent = "$9";
+    dish9Container.appendChild(dish9Price);
+
+    const dish9Text = document.createElement("div");
+    dish9Text.classList.add("cheesecake-text");
+    dish9Text.textContent = `Creamy vanilla cheesecake on a buttery graham cracker crust, topped with a light berry coulis.`;
+    dish9Container.appendChild(dish9Text);
+
     //footer
     const footer = document.createElement("footer");
     content.appendChild(footer);
