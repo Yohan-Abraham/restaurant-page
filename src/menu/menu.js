@@ -104,6 +104,30 @@ function menuPage() {
     dish4Text.textContent = `Whole sea bass grilled over charcoal, finished with a bright olive and caper tapenade.`;
     dish4Container.appendChild(dish4Text);
 
+    //dish 5
+    const dish5Container = document.createElement("div");
+    dish5Container.classList.add("ribeye");
+    menuContainer.appendChild(dish5Container);
+
+    const dish5Image = document.createElement("div");
+    dish5Image.classList.add("ribeye-img");
+    dish5Container.appendChild(dish5Image);
+
+    const dish5Header = document.createElement("div");
+    dish5Header.classList.add("ribeye-header");
+    dish5Header.textContent = "Wood-Fired Ribeye Steak";
+    dish5Container.appendChild(dish5Header);
+
+    const dish5Price = document.createElement("div");
+    dish5Price.classList.add("ribeye-price");
+    dish5Price.textContent = "$30";
+    dish5Container.appendChild(dish5Price);
+
+    const dish5Text = document.createElement("div");
+    dish5Text.classList.add("ribeye-text");
+    dish5Text.textContent = `Dry-aged ribeye, seasoned with sea salt and thyme, served with roasted potatoes and grilled asparagus.`;
+    dish5Container.appendChild(dish5Text);
+
 
     //footer
     const footer = document.createElement("footer");
